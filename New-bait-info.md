@@ -2,6 +2,8 @@
 
 Below are charts of all the baits and their attractiveness that this mod adds (by animal).
 
+Some baits have been condensed to make the tables shorter (ie. all the different berries are just listed as "Berries").
+
 ## Birds
 |Bait|Attractiveness|
 |--|--|
